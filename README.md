@@ -26,7 +26,7 @@ Publish the website in Localhost.
 
 ## PROGRAM :
 html
-```<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
     <title>Standard Calculator</title>
@@ -72,11 +72,11 @@ html
     <script src="{% static 'js/script.js' %}"></script>
 
 </body>
-</html> ```
+</html> 
 
 css
 
-```body {
+body {
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #667eea, #764ba2);
     display: flex;
@@ -136,11 +136,11 @@ input {
     border: none;
     border-radius: 8px;
     cursor: pointer;
-} ```
+} 
 
 javascript
 
-```function calculate(operator) {
+function calculate(operator) {
 
     let num1 = parseFloat(document.getElementById("num1").value);
     let num2 = parseFloat(document.getElementById("num2").value);
@@ -194,11 +194,12 @@ function clearCalculator() {
     document.getElementById("num2").value = "";
 
     document.getElementById("result").innerHTML = "Result: ";
-} ```
+} 
 
 ## OUTPUT:
 
-![alt text](image.png)
+<img width="1902" height="1017" alt="image" src="https://github.com/user-attachments/assets/eed012da-1993-4a3d-a3fe-5b072408c703" />
+
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
